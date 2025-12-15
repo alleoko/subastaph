@@ -16,7 +16,7 @@ Create docker-compose.yml (WordPress + MySQL)
 
 Run locally: docker compose up -d
 
-Complete WordPress setup (http://localhost:8080)
+Complete WordPress setup (http://localhost:8081)
 
 Install and configure plugins:
 
